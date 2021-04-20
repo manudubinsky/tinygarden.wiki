@@ -1,9 +1,11 @@
 Welcome to the tinygarden wiki!
 
 
-tinygarden  is a java package for testing properties of spanning trees. 
+_tinygarden_  is a java package for testing properties of spanning trees. 
 
-* [[SpanningTreesMatsui|SpanningTreesMatsui]]
+The set of spanning trees of an arbitrary graph can be  very large 
+
+* [[SpanningTreesMatsui|SpanningTreesMatsui]]: 
 * [[SpanningTreesMatsuiCollector|SpanningTreesMatsuiCollector]]
 * [[SpanningTreesMatsuiProcessor|SpanningTreesMatsuiProcessor]]
 
