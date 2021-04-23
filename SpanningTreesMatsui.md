@@ -1,4 +1,4 @@
-This class generates the set of spanning trees of a given graph. The set can be very large so it designed to process small instances, i.e.: graphs of at most 40 edges. Otherwise it will execute for a very long time.
+This class generates the set of spanning trees of a given graph. The set can be very large, so it is designed to process small instances, i.e.: graphs of at most 40 edges. Otherwise it will execute for a very long time.
 
 It implements Matsui algorithm:
 
